@@ -1,0 +1,566 @@
+{
+  "capabilities": [
+    {
+      "authorization_status": "AUTHORIZED",
+      "failure_behavior": "reports FAILED with the probe error",
+      "id": "env.doctor",
+      "installation_status": "AVAILABLE",
+      "name": "Environment diagnostics",
+      "required_executable": "python3 (stdlib)",
+      "required_permissions": [
+        "read /proc, PATH probe"
+      ],
+      "required_resources": {
+        "memory_mb": 16
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "all"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "authorization_status": "AUTHORIZED",
+      "failure_behavior": "project marked with scan error; others still reported",
+      "id": "project.discovery",
+      "installation_status": "AVAILABLE",
+      "name": "Read-only project discovery",
+      "required_executable": "python3 (stdlib)",
+      "required_permissions": [
+        "read workspace"
+      ],
+      "required_resources": {
+        "memory_mb": 64
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "all"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "authorization_status": "AUTHORIZED",
+      "failure_behavior": "facets report NOT_FOUND rather than guessing",
+      "id": "project.intelligence",
+      "installation_status": "AVAILABLE",
+      "name": "Multi-language project intelligence",
+      "required_executable": "python3 (stdlib)",
+      "required_permissions": [
+        "read project files"
+      ],
+      "required_resources": {
+        "memory_mb": 64
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "python",
+        "node",
+        "java-maven",
+        "java-gradle",
+        "go",
+        "rust",
+        "unknown"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "authorization_status": "AUTHORIZED",
+      "failure_behavior": "non-zero exit -> FAILED report with output tail",
+      "id": "test.mecc_self",
+      "installation_status": "AVAILABLE",
+      "name": "MECC self-test execution",
+      "required_executable": "pytest (MECC venv)",
+      "required_permissions": [
+        "execute MECC tests"
+      ],
+      "required_resources": {
+        "memory_mb": 256
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "python (MECC itself)"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "authorization_status": "BLOCKED",
+      "failure_behavior": "refused with BLOCKED until separate per-project approval is recorded",
+      "id": "test.project",
+      "installation_status": "AVAILABLE",
+      "name": "Discovered-project test execution",
+      "required_executable": "project-defined",
+      "required_permissions": [
+        "execute third-party code"
+      ],
+      "required_resources": {
+        "memory_mb": 512
+      },
+      "security_classification": "high \u2014 executes untrusted code",
+      "supported_project_types": [
+        "all"
+      ],
+      "verification_status": "NOT_TESTED"
+    },
+    {
+      "authorization_status": "BLOCKED",
+      "failure_behavior": "refused with BLOCKED until separate authorization",
+      "id": "build.project",
+      "installation_status": "AVAILABLE",
+      "name": "Discovered-project build/package",
+      "required_executable": "project-defined",
+      "required_permissions": [
+        "execute third-party code",
+        "write build outputs"
+      ],
+      "required_resources": {
+        "memory_mb": 512
+      },
+      "security_classification": "high \u2014 executes untrusted code",
+      "supported_project_types": [
+        "all"
+      ],
+      "verification_status": "NOT_TESTED"
+    },
+    {
+      "authorization_status": "AUTHORIZED",
+      "failure_behavior": "missing -> NOT_AVAILABLE in evidence; never a PASS",
+      "id": "security.bandit",
+      "installation_status": "AVAILABLE",
+      "name": "Python SAST (Bandit)",
+      "required_executable": "bandit (MECC venv)",
+      "required_permissions": [
+        "read source"
+      ],
+      "required_resources": {
+        "memory_mb": 128
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "python"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "authorization_status": "AUTHORIZED",
+      "failure_behavior": "missing or unparseable -> NOT_AVAILABLE/FAILED; never a PASS",
+      "id": "security.pip_audit",
+      "installation_status": "AVAILABLE",
+      "name": "Dependency vulnerability audit",
+      "required_executable": "pip-audit (MECC venv)",
+      "required_permissions": [
+        "read venv inventory",
+        "network: PyPI advisory DB"
+      ],
+      "required_resources": {
+        "memory_mb": 256
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "python"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "authorization_status": "AUTHORIZED",
+      "failure_behavior": "findings reported as pattern+file+line only, values never printed",
+      "id": "security.secret_scan",
+      "installation_status": "AVAILABLE",
+      "name": "Secret-pattern scan (stdlib)",
+      "required_executable": "python3 (stdlib)",
+      "required_permissions": [
+        "read MECC files"
+      ],
+      "required_resources": {
+        "memory_mb": 32
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "all"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "authorization_status": "BLOCKED",
+      "failure_behavior": "not installed (Tier B not authorized); evidence reports NOT_AVAILABLE",
+      "id": "security.semgrep",
+      "installation_status": "NOT_AVAILABLE",
+      "name": "Semgrep SAST",
+      "required_executable": "semgrep",
+      "required_permissions": [
+        "read source"
+      ],
+      "required_resources": {
+        "memory_mb": 512
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "python",
+        "javascript",
+        "typescript",
+        "java",
+        "go"
+      ],
+      "verification_status": "NOT_TESTED"
+    },
+    {
+      "authorization_status": "BLOCKED",
+      "failure_behavior": "not installed (Tier B not authorized); evidence reports NOT_AVAILABLE",
+      "id": "security.gitleaks",
+      "installation_status": "NOT_AVAILABLE",
+      "name": "Gitleaks secret scanning",
+      "required_executable": "gitleaks",
+      "required_permissions": [
+        "read files"
+      ],
+      "required_resources": {
+        "memory_mb": 128
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "all"
+      ],
+      "verification_status": "NOT_TESTED"
+    },
+    {
+      "authorization_status": "BLOCKED",
+      "failure_behavior": "not installed (Tier B not authorized); evidence reports NOT_AVAILABLE",
+      "id": "security.trivy",
+      "installation_status": "NOT_AVAILABLE",
+      "name": "Trivy vulnerability scanning",
+      "required_executable": "trivy",
+      "required_permissions": [
+        "read files"
+      ],
+      "required_resources": {
+        "memory_mb": 512
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "all"
+      ],
+      "verification_status": "NOT_TESTED"
+    },
+    {
+      "authorization_status": "AUTHORIZED",
+      "failure_behavior": "missing venv -> MISSING_TOOL error, no SBOM written",
+      "id": "sbom.mecc",
+      "installation_status": "AVAILABLE",
+      "name": "SBOM of MECC venv (resolved)",
+      "required_executable": "pip (MECC venv)",
+      "required_permissions": [
+        "read venv inventory"
+      ],
+      "required_resources": {
+        "memory_mb": 64
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "python"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "authorization_status": "AUTHORIZED",
+      "failure_behavior": "output always marked INCOMPLETE_RESOLUTION; versions never invented",
+      "id": "sbom.manifest",
+      "installation_status": "AVAILABLE",
+      "name": "Manifest-derived dependency inventory",
+      "required_executable": "python3 (stdlib)",
+      "required_permissions": [
+        "read manifests"
+      ],
+      "required_resources": {
+        "memory_mb": 32
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "python",
+        "node",
+        "java-maven",
+        "go",
+        "rust"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "authorization_status": "AUTHORIZED",
+      "failure_behavior": "criteria report NOT_FOUND/NOT_TESTED instead of inferred passes",
+      "id": "readiness.enterprise",
+      "installation_status": "AVAILABLE",
+      "name": "Enterprise readiness analysis",
+      "required_executable": "python3 (stdlib)",
+      "required_permissions": [
+        "read project files"
+      ],
+      "required_resources": {
+        "memory_mb": 64
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "all"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "authorization_status": "AUTHORIZED",
+      "failure_behavior": "no customers, revenue, or certifications are ever inferred",
+      "id": "readiness.commercial",
+      "installation_status": "AVAILABLE",
+      "name": "Commercialization readiness analysis",
+      "required_executable": "python3 (stdlib)",
+      "required_permissions": [
+        "read project files"
+      ],
+      "required_resources": {
+        "memory_mb": 64
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "all"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "authorization_status": "AUTHORIZED",
+      "failure_behavior": "edges require evidence (shared dep, shared type, cross-reference)",
+      "id": "synergy.platform",
+      "installation_status": "AVAILABLE",
+      "name": "Platform synergy analysis",
+      "required_executable": "python3 (stdlib)",
+      "required_permissions": [
+        "read registry + manifests"
+      ],
+      "required_resources": {
+        "memory_mb": 64
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "all"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "authorization_status": "BLOCKED",
+      "failure_behavior": "detection only; installation requires separate authorization (Tier C)",
+      "id": "toolchain.java",
+      "installation_status": "NOT_AVAILABLE",
+      "name": "Java build toolchain",
+      "required_executable": "java/javac/mvn/gradle",
+      "required_permissions": [
+        "install (not granted)"
+      ],
+      "required_resources": {
+        "memory_mb": 1024
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "java-maven",
+        "java-gradle"
+      ],
+      "verification_status": "NOT_TESTED"
+    },
+    {
+      "authorization_status": "BLOCKED",
+      "failure_behavior": "detection only; installation requires separate authorization",
+      "id": "toolchain.go_rust",
+      "installation_status": "NOT_AVAILABLE",
+      "name": "Go / Rust toolchains",
+      "required_executable": "go/cargo",
+      "required_permissions": [
+        "install (not granted)"
+      ],
+      "required_resources": {
+        "memory_mb": 1024
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "go",
+        "rust"
+      ],
+      "verification_status": "NOT_TESTED"
+    },
+    {
+      "authorization_status": "BLOCKED",
+      "failure_behavior": "absent by design; MECC keeps a first-class no-Docker path",
+      "id": "runtime.containers",
+      "installation_status": "NOT_AVAILABLE",
+      "name": "Container runtime",
+      "required_executable": "docker/podman",
+      "required_permissions": [
+        "install (not granted)"
+      ],
+      "required_resources": {
+        "memory_mb": 1024
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "all"
+      ],
+      "verification_status": "NOT_TESTED"
+    },
+    {
+      "authorization_status": "AUTHORIZED",
+      "failure_behavior": "any digest/expiry/consumption mismatch -> execution BLOCKED",
+      "id": "execution.authorization",
+      "installation_status": "AVAILABLE",
+      "name": "Plan-bound execution approvals",
+      "required_executable": "python3 (stdlib)",
+      "required_permissions": [
+        "issue/validate/consume approval records under MECC security/"
+      ],
+      "required_resources": {
+        "memory_mb": 32
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "all"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "authorization_status": "AUTHORIZED",
+      "failure_behavior": "runtime probe failure -> execution BLOCKED, never an unsandboxed fallback",
+      "id": "execution.sandbox",
+      "installation_status": "AVAILABLE",
+      "name": "Sandboxed execution backend (fixtures)",
+      "required_executable": "unshare + chroot",
+      "required_permissions": [
+        "namespaces, bind mounts, chroot \u2014 operated by the MECC supervisor"
+      ],
+      "required_resources": {
+        "memory_mb": 256
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "python",
+        "node"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "authorization_status": "BLOCKED",
+      "failure_behavior": "refused in Phase 3 by directive \u00a711 even though the backend exists",
+      "id": "execution.discovered_projects",
+      "installation_status": "AVAILABLE",
+      "name": "Execution of discovered projects",
+      "required_executable": "sandbox backend",
+      "required_permissions": [
+        "separate per-project owner approval (not granted in Phase 3)"
+      ],
+      "required_resources": {
+        "memory_mb": 512
+      },
+      "security_classification": "high \u2014 executes untrusted code",
+      "supported_project_types": [
+        "all"
+      ],
+      "verification_status": "NOT_TESTED"
+    },
+    {
+      "authorization_status": "AUTHORIZED",
+      "failure_behavior": "required NOT_AVAILABLE check -> gate NOT_AVAILABLE, never PASS",
+      "id": "security.gates",
+      "installation_status": "AVAILABLE",
+      "name": "Configurable security gate policies",
+      "required_executable": "python3 (stdlib)",
+      "required_permissions": [
+        "read security evidence + policy config"
+      ],
+      "required_resources": {
+        "memory_mb": 16
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "all"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "authorization_status": "AUTHORIZED",
+      "failure_behavior": "unsafe symlink/hardlink/special file -> snapshot creation refused",
+      "id": "snapshot.capture",
+      "installation_status": "AVAILABLE",
+      "name": "Immutable source snapshots",
+      "required_executable": "python3 (stdlib)",
+      "required_permissions": [
+        "read project tree, write MECC build/snapshots"
+      ],
+      "required_resources": {
+        "memory_mb": 64
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "all"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "authorization_status": "AUTHORIZED",
+      "failure_behavior": "a request authorizes nothing; granting is a separate owner act",
+      "id": "qualification.requests",
+      "installation_status": "AVAILABLE",
+      "name": "Pending authorization requests",
+      "required_executable": "python3 (stdlib)",
+      "required_permissions": [
+        "write MECC reports"
+      ],
+      "required_resources": {
+        "memory_mb": 32
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "all"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "authorization_status": "AUTHORIZED",
+      "failure_behavior": "hashes are locally generated SHA-256, explicitly NOT signed attestations",
+      "id": "evidence.bundles",
+      "installation_status": "AVAILABLE",
+      "name": "Execution evidence bundles",
+      "required_executable": "python3 (stdlib)",
+      "required_permissions": [
+        "write artifacts/evidence"
+      ],
+      "required_resources": {
+        "memory_mb": 32
+      },
+      "security_classification": "internal",
+      "supported_project_types": [
+        "all"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "authorization_status": "AUTHORIZED",
+      "failure_behavior": "Phase 2 does not exercise the Bridge; read-only when used, never bypass OAuth",
+      "id": "bridge.integration",
+      "installation_status": "AVAILABLE",
+      "name": "JAVA1KIND Bridge integration",
+      "required_executable": "existing connector",
+      "required_permissions": [
+        "OAuth scopes bridge.read/search/analyze"
+      ],
+      "required_resources": {
+        "memory_mb": 32
+      },
+      "security_classification": "external service",
+      "supported_project_types": [
+        "all"
+      ],
+      "verification_status": "NOT_TESTED"
+    }
+  ],
+  "generated": "2026-10-27T06:15:50Z",
+  "note": "Installation, authorization, and verification are independent axes. An installed tool is not thereby authorized; an authorized capability is not thereby verified.",
+  "registry_version": "2.0",
+  "status_vocabulary": [
+    "AVAILABLE",
+    "AUTHORIZED",
+    "VERIFIED",
+    "NOT_AVAILABLE",
+    "BLOCKED",
+    "FAILED"
+  ]
+}

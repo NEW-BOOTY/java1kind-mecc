@@ -1,0 +1,41 @@
+{
+  "adapter": "python.pytest",
+  "authorization_issued_by": "phase4-test",
+  "authorization_ref": "3db31095402d4312",
+  "completed_at": "2026-10-27T06:16:08Z",
+  "duration_s": 1.13,
+  "exit_code": 0,
+  "exit_status": "COMPLETED",
+  "integrity_note": "All digests in this bundle are locally generated SHA-256 hashes. This is NOT a signed attestation: no signing key or authorized signing mechanism is configured in MECC.",
+  "kind": "mecc_execution_evidence",
+  "operation": "test",
+  "operation_id": "91153b92daf1",
+  "output_artifacts": [],
+  "plan_digest": "82cf2e41c4081dffa94d2e15edd9618727aae3fb8c6d2543e94533ce478f827a",
+  "project": "/tmp/pytest-of-root/pytest-26/test_sandbox_hardening_propert0/snapproj9",
+  "resource_utilization": {
+    "disk_free_gb_after": 138.15,
+    "disk_free_gb_before": 138.15,
+    "memory_available_before_mb": 421,
+    "peak_rss_mb": 29.6
+  },
+  "source_digest": "526894725d38b136e89b1391b1cb9e25d2fa2fccbded012ed86d91693d3910e9",
+  "started_at": "2026-10-27T06:16:06Z",
+  "stderr_tail": [],
+  "stdout_tail": [
+    "============================= test session starts ==============================",
+    "platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.7.0",
+    "rootdir: /project",
+    "configfile: pyproject.toml",
+    "plugins: platformdirs-4.13.5",
+    "collected 5 items",
+    "",
+    "../project/tests/test_hardening.py .....                                 [100%]",
+    "",
+    "============================== 5 passed in 0.09s ==============================="
+  ],
+  "toolchain_versions": {
+    "node": "v24.22.1",
+    "python": "3.12.3"
+  }
+}

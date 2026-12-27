@@ -1,0 +1,17 @@
+f8afc60b935c75d8643a3f43c756e47e19b358db1feacd8137b3616957a9c53e  /home/hatch/workspace/.tools/package/package.json
+50016a05d6e8ec89962b6c946b308b7c89d5ec2c5e4cb3958cf8c26930099456  /home/hatch/workspace/auricore-enterprise/AURICORE/pyproject.toml
+091a04fa67c7907b98e106fcff8b964e13129754fce72d24f3025b97c4887fa3  /home/hatch/workspace/coi-chase/.next/package.json
+d46e830a5c24e4df583b8324afe55b16ac5970f4d07871e34c356b43d8707c01  /home/hatch/workspace/coi-chase/package.json
+450a0653ec5c7a2c1b70f444fdca43f4f9ff386ff9d7c9a775e5b13576ed2eaa  /home/hatch/workspace/find-my-money/requirements.txt
+d53f1158b8f8b1515c5b44775758d41fb960e3fe6db2a07966dc7aa32e0180ce  /home/hatch/workspace/java1kind-ai-bridge-build/JAVA1KIND-AI-BRIDGE/pyproject.toml
+995628f2c5847a7f23fe81338cd7b9a92db4d1423c6edc12e4bff80e3031ec4a  /home/hatch/workspace/java1kind-ai-bridge-build/JAVA1KIND-AI-BRIDGE/requirements.txt
+d0678e8df5c549c253790890fb685b121fe078715eb151fab9c8cbcc8eba3e9f  /home/hatch/workspace/java1kind-autofinish-build/JAVA1KIND-AUTOFINISH/pyproject.toml
+c95c78ed88c263842906ac962b744751541063b481d6b28fd9d33fce95c671b8  /home/hatch/workspace/java1kind-autofinish-build/JAVA1KIND-AUTOFINISH/requirements.txt
+e449b741fb8f0deb98f6173da5692bcfc51a29b97406a08b381a93686e34f931  /home/hatch/workspace/java1kind-prompt-commerce/package.json
+c5de72ef71328e4b2a5dc3f9c78eee8bbaac4cab1d506c902330d88d14be9a59  /home/hatch/workspace/nexus-7/pyproject.toml
+3a9aea5294849e5ba9bccba43ee090a51250cc0569f4076f588e1abc78a74c7a  /home/hatch/workspace/nexus-7/requirements.txt
+3b807fdaaf8a8dcd3f96b774248f8bb22a5987dcbfad4d0754be9383e67bb769  /home/hatch/workspace/recallradar/pyproject.toml
+7ed3ab329969baab240b03e767cd593c110eccee08003f31f7d97e6420bcefe1  /home/hatch/workspace/recallradar/web/package.json
+768f78b0ee7a3acc5037614d2742b85ef25c8b467cfe2c56990d3084b1b12543  /home/hatch/workspace/revenue-sentinel-pkg/revenue-sentinel/requirements.txt
+768f78b0ee7a3acc5037614d2742b85ef25c8b467cfe2c56990d3084b1b12543  /home/hatch/workspace/revenue-sentinel/requirements.txt
+46d90ed381b478ccf6192a325219ccd526cb3a4afba0aa19e728ba32f5172233  /home/hatch/workspace/waiverdesk/package.json

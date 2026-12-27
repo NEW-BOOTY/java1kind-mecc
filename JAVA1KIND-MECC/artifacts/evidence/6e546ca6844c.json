@@ -1,0 +1,32 @@
+{
+  "adapter": "python.pytest",
+  "authorization_issued_by": "phase3-test",
+  "authorization_ref": "779411e6eac2499e",
+  "completed_at": "2026-10-27T05:54:20Z",
+  "duration_s": 0.04,
+  "exit_code": 254,
+  "exit_status": "FAILED",
+  "integrity_note": "All digests in this bundle are locally generated SHA-256 hashes. This is NOT a signed attestation: no signing key or authorized signing mechanism is configured in MECC.",
+  "kind": "mecc_execution_evidence",
+  "operation": "test",
+  "operation_id": "6e546ca6844c",
+  "output_artifacts": [],
+  "plan_digest": "c0096d9a6fc090e6cfa147020a32039194525911499b7ff08700ebbef1c4a0a5",
+  "project": "/tmp/pytest-of-root/pytest-6/test_execute_fixture_end_to_en0/fixproj4",
+  "resource_utilization": {
+    "disk_free_gb_after": 138.16,
+    "disk_free_gb_before": 138.16,
+    "memory_available_before_mb": 791,
+    "peak_rss_mb": 2.0
+  },
+  "source_digest": "4b5827cb79248a7847f06be73627171b5e37aa3de33b3ea47505c28df012f4d6",
+  "started_at": "2026-10-27T05:54:19Z",
+  "stderr_tail": [
+    "/home/hatch/workspace/JAVA1KIND-MECC/build/sandbox_exec.sh: fork: Cannot allocate memory"
+  ],
+  "stdout_tail": [],
+  "toolchain_versions": {
+    "node": "v24.22.1",
+    "python": "3.12.3"
+  }
+}

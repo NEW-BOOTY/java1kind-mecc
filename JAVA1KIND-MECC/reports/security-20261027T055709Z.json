@@ -1,0 +1,69 @@
+{
+  "evidence": [
+    {
+      "check": "bandit_sast",
+      "verdict": "FAIL"
+    },
+    {
+      "check": "pip_audit_dependencies",
+      "verdict": "PASS"
+    },
+    {
+      "check": "secret_pattern_scan",
+      "detail": "150 files scanned",
+      "verdict": "PASS"
+    },
+    {
+      "check": "semgrep_scan",
+      "verdict": "NOT_AVAILABLE"
+    },
+    {
+      "check": "gitleaks_scan",
+      "verdict": "NOT_AVAILABLE"
+    },
+    {
+      "check": "trivy_scan",
+      "verdict": "NOT_AVAILABLE"
+    },
+    {
+      "check": "syft_scan",
+      "verdict": "NOT_AVAILABLE"
+    }
+  ],
+  "honesty_note": "Absence of findings is limited to the scanners actually run. NOT_AVAILABLE scanners prove nothing.",
+  "overall": "FAIL",
+  "python": "3.12.3",
+  "scanners": {
+    "bandit": {
+      "error": "unparseable bandit output",
+      "status": "FAILED"
+    },
+    "gitleaks": {
+      "note": "not installed (Phase 1 authorization covers pytest/coverage/bandit/pip-audit only)",
+      "status": "NOT_AVAILABLE"
+    },
+    "pip-audit": {
+      "dependencies_checked": 36,
+      "status": "VERIFIED",
+      "vulnerable_dependencies": []
+    },
+    "semgrep": {
+      "note": "not installed (Phase 1 authorization covers pytest/coverage/bandit/pip-audit only)",
+      "status": "NOT_AVAILABLE"
+    },
+    "syft": {
+      "note": "not installed (Phase 1 authorization covers pytest/coverage/bandit/pip-audit only)",
+      "status": "NOT_AVAILABLE"
+    },
+    "trivy": {
+      "note": "not installed (Phase 1 authorization covers pytest/coverage/bandit/pip-audit only)",
+      "status": "NOT_AVAILABLE"
+    }
+  },
+  "secret_scan": {
+    "files_scanned": 150,
+    "findings": [],
+    "status": "VERIFIED"
+  },
+  "status": "FAIL"
+}

@@ -1,0 +1,25 @@
+{
+  "approval_contract": "No candidate command runs without an explicit, per-project approval recorded by the owner. Planning is read-only.",
+  "candidate_test_commands": [
+    {
+      "authorization": "SEPARATE_APPROVAL_REQUIRED",
+      "basis": "python manifest + tests/framework detected",
+      "command": "python -m pytest",
+      "ecosystem": "python",
+      "est_cpu": "1 core, minutes",
+      "est_memory_mb": 256,
+      "network_requirements": "POSSIBLE \u2014 dependency resolution or test fixtures may use the network; not verified without execution",
+      "possible_filesystem_modifications": "POSSIBLE \u2014 test runs commonly write caches, coverage data, and build outputs",
+      "resource_class": "medium",
+      "security_risk": "Executes third-party project code with the VM's privileges (root). Treat as untrusted until reviewed."
+    }
+  ],
+  "execution_performed": false,
+  "path": "/home/hatch/workspace/recallradar",
+  "project": "recallradar",
+  "status": "PROPOSED_NOT_EXECUTED",
+  "types": [
+    "node",
+    "python"
+  ]
+}

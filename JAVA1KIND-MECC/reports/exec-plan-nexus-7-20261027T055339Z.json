@@ -1,0 +1,41 @@
+{
+  "adapter": "python.pytest",
+  "args": [
+    "-m",
+    "pytest",
+    "-p",
+    "no:cacheprovider",
+    "/project"
+  ],
+  "cwd": "/work",
+  "env": {
+    "HOME": "/work",
+    "LANG": "C.UTF-8",
+    "PATH": "/usr/local/bin:/usr/bin:/bin:/mecc/venv/bin"
+  },
+  "executable": "/mecc/venv/bin/python",
+  "execution_activation": "ACTIVE_SANDBOX",
+  "fs_policy": {
+    "project_mount": "read-only at /project",
+    "symlinks_escaping_project": [],
+    "writable": [
+      "/work"
+    ]
+  },
+  "network_policy": "none (dedicated network namespace, loopback down)",
+  "operation": "test",
+  "plan_digest": "307409483b888a32331449383fd1706b778cea5641aba8ee344654ca67715cd8",
+  "project": "/home/hatch/workspace/nexus-7",
+  "resource_limits": {
+    "concurrency": 1,
+    "est_memory_mb": 256,
+    "min_available_memory_mb": 256,
+    "min_disk_free_gb": 1.0,
+    "timeout_s": 600
+  },
+  "source_digest": "fe34e7b4281811bb5623b1946d78b4b0681ba80f6b8e1b97ee07986946d8fa3c",
+  "toolchain_prerequisites": [
+    "MECC venv python",
+    "project importable from /project"
+  ]
+}

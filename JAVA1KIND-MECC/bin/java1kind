@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# Copyright © 2025 Devin B. Royal. All Rights Reserved.
+# java1kind — JAVA1KIND MECC CLI entry point.
+# Uses the MECC venv Python when present, otherwise system python3.
+# No Docker required (or used) by this command center.
+set -euo pipefail
+MECC_HOME="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+PY="$MECC_HOME/venv/bin/python"
+if [ ! -x "$PY" ]; then
+  PY="$(command -v python3)"
+fi
+PYTHONPATH="$MECC_HOME/src${PYTHONPATH:+:$PYTHONPATH}" exec "$PY" -m java1kind_mecc.cli "$@"
+# Copyright © 2025 Devin B. Royal. All Rights Reserved.

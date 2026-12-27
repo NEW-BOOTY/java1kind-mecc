@@ -1,0 +1,12 @@
+{
+  "files": 46,
+  "ok": false,
+  "original_project": "/home/hatch/workspace/recallradar",
+  "recomputed_digest": "a32c2689929722024be8c7ee57c2f85a933e1ad7c1b3119eabae2678ce498302",
+  "rejected_on_verify": [],
+  "reused": false,
+  "snapshot_digest": "2cc40ab967aea3aee057c66f558bfb3dd50ffef8d1d7b18c44629618c2cbea2c",
+  "snapshot_dir": "/home/hatch/workspace/JAVA1KIND-MECC/build/snapshots/2cc40ab967aea3ae",
+  "source_digest": "7fcef17e13346c9a8d45de3a6c5b3182279921e3a5d152ae76769af824dc5950",
+  "tree": "/home/hatch/workspace/JAVA1KIND-MECC/build/snapshots/2cc40ab967aea3ae/tree"
+}

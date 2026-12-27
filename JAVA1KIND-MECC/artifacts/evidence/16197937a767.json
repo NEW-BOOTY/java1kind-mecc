@@ -1,0 +1,41 @@
+{
+  "adapter": "python.pytest",
+  "authorization_issued_by": "phase4-test",
+  "authorization_ref": "6c76b349bfd34410",
+  "completed_at": "2026-10-27T06:16:09Z",
+  "duration_s": 1.17,
+  "exit_code": 0,
+  "exit_status": "COMPLETED",
+  "integrity_note": "All digests in this bundle are locally generated SHA-256 hashes. This is NOT a signed attestation: no signing key or authorized signing mechanism is configured in MECC.",
+  "kind": "mecc_execution_evidence",
+  "operation": "test",
+  "operation_id": "16197937a767",
+  "output_artifacts": [],
+  "plan_digest": "cf1b69a317e09fff22fe071358b0eaa7b3d19333a7655ee852557c6d2cc09030",
+  "project": "/tmp/pytest-of-root/pytest-26/test_sandbox_memory_growth_rss0/memproj",
+  "resource_utilization": {
+    "disk_free_gb_after": 138.15,
+    "disk_free_gb_before": 138.15,
+    "memory_available_before_mb": 404,
+    "peak_rss_mb": 149.2
+  },
+  "source_digest": "cecac1806a4e7def10e668956c2431be91d4ef1eb66a5544d2097caa6e619d06",
+  "started_at": "2026-10-27T06:16:08Z",
+  "stderr_tail": [],
+  "stdout_tail": [
+    "============================= test session starts ==============================",
+    "platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.7.0",
+    "rootdir: /project",
+    "configfile: pyproject.toml",
+    "plugins: platformdirs-4.13.5",
+    "collected 1 item",
+    "",
+    "../project/tests/test_mem.py .                                           [100%]",
+    "",
+    "============================== 1 passed in 0.73s ==============================="
+  ],
+  "toolchain_versions": {
+    "node": "v24.22.1",
+    "python": "3.12.3"
+  }
+}

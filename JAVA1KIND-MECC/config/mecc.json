@@ -1,0 +1,1 @@
+{"concurrency":1,"copyright":"Copyright © Devin B. Royal. All Rights Reserved.","max_files_per_project_scan":20000,"min_available_memory_mb_for_heavy_ops":256,"min_disk_free_gb":1.0,"name":"JAVA1KIND-MECC","scan_exclude_dirs":["node_modules",".git",".venv","venv","__pycache__",".astro","dist","JAVA1KIND-MECC"],"version":"0.4.0-phase4","workspace_root":"/home/hatch/workspace"}

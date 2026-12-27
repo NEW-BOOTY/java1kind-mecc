@@ -1,0 +1,37 @@
+{
+  "file_count": 288,
+  "has_tests": true,
+  "is_git_repo": true,
+  "languages_by_file_count": {
+    "javascript": 7,
+    "json": 6,
+    "markdown": 12,
+    "python": 4,
+    "shell": 2,
+    "sql": 8,
+    "toml": 1,
+    "typescript": 4,
+    "yaml": 2
+  },
+  "manifests": [
+    "package.json"
+  ],
+  "name": "waiverdesk",
+  "note": "Read-only. No build script was executed and nothing was modified.",
+  "package_json": {
+    "dependency_count": 3,
+    "name": "waiverdesk",
+    "script_names": [
+      "build",
+      "check",
+      "dev",
+      "preview"
+    ],
+    "version": "0.2.0"
+  },
+  "path": "/home/hatch/workspace/waiverdesk",
+  "status": "VERIFIED",
+  "types": [
+    "node"
+  ]
+}

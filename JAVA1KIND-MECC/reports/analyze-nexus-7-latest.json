@@ -1,0 +1,50 @@
+{
+  "file_count": 17,
+  "has_tests": true,
+  "intelligence": {
+    "build_systems": [
+      "python-packaging"
+    ],
+    "ci_cd": [],
+    "container_configs": [
+      "dockerfile"
+    ],
+    "declared_dependencies": {
+      "python": [
+        "pydantic"
+      ]
+    },
+    "dependency_managers": [
+      "pip"
+    ],
+    "deployment_manifests": [],
+    "documentation": [
+      "README.md"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "lockfiles": [],
+    "security_configs": [],
+    "test_frameworks": []
+  },
+  "is_git_repo": false,
+  "languages_by_file_count": {
+    "markdown": 4,
+    "python": 2,
+    "shell": 1,
+    "toml": 1
+  },
+  "manifests": [
+    "pyproject.toml",
+    "requirements.txt"
+  ],
+  "name": "nexus-7",
+  "note": "Read-only. No build script was executed and nothing was modified. Detection does not imply execution permission.",
+  "package_json": null,
+  "path": "/home/hatch/workspace/nexus-7",
+  "status": "VERIFIED",
+  "types": [
+    "python"
+  ]
+}

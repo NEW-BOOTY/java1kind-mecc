@@ -1,0 +1,51 @@
+{
+  "adapter": "python.pytest",
+  "authorization_issued_by": "debug",
+  "authorization_ref": "f9fa531253444da6",
+  "completed_at": "2026-10-27T06:13:31Z",
+  "duration_s": 0.67,
+  "exit_code": 2,
+  "exit_status": "FAILED",
+  "integrity_note": "All digests in this bundle are locally generated SHA-256 hashes. This is NOT a signed attestation: no signing key or authorized signing mechanism is configured in MECC.",
+  "kind": "mecc_execution_evidence",
+  "operation": "test",
+  "operation_id": "0c78e31b5985",
+  "output_artifacts": [],
+  "plan_digest": "4531a07a0a813efff932b8ec1bc13ba8a7807d68eb0165099e82c21479d819cd",
+  "project": "/tmp/tmpyfspe9up/dbg9b",
+  "resource_utilization": {
+    "disk_free_gb_after": 138.15,
+    "disk_free_gb_before": 138.15,
+    "memory_available_before_mb": 599,
+    "peak_rss_mb": 39.1
+  },
+  "source_digest": "7b3e0fdeb9d621d3bb84a48599d25728eb6e9a54986091c7541914a64be8b9c3",
+  "started_at": "2026-10-27T06:13:30Z",
+  "stderr_tail": [],
+  "stdout_tail": [
+    "<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked",
+    "    ???",
+    "<frozen importlib._bootstrap>:935: in _load_unlocked",
+    "    ???",
+    "/mecc/venv/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:179: in exec_module",
+    "    source_stat, co = _rewrite_test(fn, self.config)",
+    "                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "/mecc/venv/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:348: in _rewrite_test",
+    "    tree = ast.parse(source, filename=strfn)",
+    "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "/usr/lib/python3.12/ast.py:52: in parse",
+    "    return compile(source, filename, mode, flags,",
+    "E     File \"/project/tests/test_hardening.py\", line 15",
+    "E       \"import os",
+    "E       ^",
+    "E   SyntaxError: unterminated string literal (detected at line 15)",
+    "=========================== short test summary info ============================",
+    "ERROR ../project/tests/test_hardening.py",
+    "!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!",
+    "=============================== 1 error in 0.26s ==============================="
+  ],
+  "toolchain_versions": {
+    "node": "v24.22.1",
+    "python": "3.12.3"
+  }
+}

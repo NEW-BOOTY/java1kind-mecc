@@ -1,0 +1,107 @@
+{
+  "approval_token": null,
+  "exact_command_in_sandbox": [
+    "/mecc/venv/bin/python",
+    "-m",
+    "pytest",
+    "-p",
+    "no:cacheprovider",
+    "/project"
+  ],
+  "executed_tree": "/home/hatch/workspace/JAVA1KIND-MECC/build/snapshots/f22f190f9feac462/tree",
+  "execution_timeout_s": 600,
+  "expected_outputs": [
+    "pytest results on stdout (captured into the evidence bundle)",
+    "files written by tests, if any, confined to the work directory",
+    "an execution evidence bundle under MECC/artifacts/evidence/"
+  ],
+  "filesystem_policy": {
+    "project_mount": "read-only at /project",
+    "symlinks_escaping_project": [],
+    "writable": [
+      "/work"
+    ]
+  },
+  "full_plan": {
+    "adapter": "python.pytest",
+    "args": [
+      "-m",
+      "pytest",
+      "-p",
+      "no:cacheprovider",
+      "/project"
+    ],
+    "cwd": "/work",
+    "env": {
+      "HOME": "/work",
+      "LANG": "C.UTF-8",
+      "PATH": "/usr/local/bin:/usr/bin:/bin:/mecc/venv/bin"
+    },
+    "executable": "/mecc/venv/bin/python",
+    "execution_activation": "ACTIVE_SANDBOX",
+    "fs_policy": {
+      "project_mount": "read-only at /project",
+      "symlinks_escaping_project": [],
+      "writable": [
+        "/work"
+      ]
+    },
+    "network_policy": "none (dedicated network namespace, loopback down)",
+    "operation": "test",
+    "plan_digest": "0b98ef9c5f336f82065cb60ea7e563ae3d5442281ecd1a9f44abf84a34826f48",
+    "project": "/home/hatch/workspace/JAVA1KIND-MECC/build/snapshots/f22f190f9feac462/tree",
+    "resource_limits": {
+      "concurrency": 1,
+      "est_memory_mb": 256,
+      "min_available_memory_mb": 256,
+      "min_disk_free_gb": 1.0,
+      "timeout_s": 600
+    },
+    "snapshot": {
+      "original_project": "/home/hatch/workspace/recallradar",
+      "snapshot_digest": "f22f190f9feac4626dc41e98e0c8f20726058fca6596521d7a7b205058e86d30",
+      "snapshot_dir": "/home/hatch/workspace/JAVA1KIND-MECC/build/snapshots/f22f190f9feac462",
+      "source_digest_at_snapshot": "7fcef17e13346c9a8d45de3a6c5b3182279921e3a5d152ae76769af824dc5950"
+    },
+    "source_digest": "7fcef17e13346c9a8d45de3a6c5b3182279921e3a5d152ae76769af824dc5950",
+    "toolchain_prerequisites": [
+      "MECC venv python",
+      "project importable from /project"
+    ]
+  },
+  "kind": "execution_authorization_request",
+  "network_policy": "none (dedicated network namespace, loopback down)",
+  "operation": "test",
+  "plan_digest": "0b98ef9c5f336f82065cb60ea7e563ae3d5442281ecd1a9f44abf84a34826f48",
+  "project": "/home/hatch/workspace/recallradar",
+  "project_name": "recallradar",
+  "resource_limits": {
+    "concurrency": 1,
+    "est_memory_mb": 256,
+    "min_available_memory_mb": 256,
+    "min_disk_free_gb": 1.0,
+    "timeout_s": 600
+  },
+  "rollback_procedure": [
+    "Execution writes only to its designated work directory (MECC/build/sandbox-work/<approval-id>) and never to the source: rollback is deleting that work directory.",
+    "The snapshot (MECC/build/snapshots/<digest>) can be deleted; the original project is byte-identical before and after (verified by source digest).",
+    "No configuration, service, or deployment state is changed by the execution, so there is nothing else to roll back."
+  ],
+  "runtime_environment": {
+    "HOME": "/work",
+    "LANG": "C.UTF-8",
+    "PATH": "/usr/local/bin:/usr/bin:/bin:/mecc/venv/bin"
+  },
+  "security_risks": [
+    "The project's test code executes for the first time inside MECC. It runs in the assessed sandbox (no network, read-only source, one writable work directory), but the sandbox is operated by a root supervisor on a shared VM \u2014 it is not a separate machine.",
+    "Tests may behave differently without network access (the engine's ingestion path targets an external API in production use); failures caused by the sandbox are evidence about the environment, not necessarily about the project.",
+    "Memory is monitored, not kernel-capped (cgroup delegation is unavailable in this VM); a runaway allocation is bounded by the 256 MB host floor checks, RSS evidence, and the execution timeout.",
+    "The snapshot freezes the source at request time. Approving later executes the snapshot, not any newer state of the original."
+  ],
+  "snapshot_digest": "f22f190f9feac4626dc41e98e0c8f20726058fca6596521d7a7b205058e86d30",
+  "snapshot_location": "/home/hatch/workspace/JAVA1KIND-MECC/build/snapshots/f22f190f9feac462",
+  "source_digest": "7fcef17e13346c9a8d45de3a6c5b3182279921e3a5d152ae76769af824dc5950",
+  "statement": "This request is PREPARED ONLY. No approval record has been created and nothing is authorized by this document. Granting requires the owner's explicit, separate decision.",
+  "status": "PENDING",
+  "working_directory": "/work"
+}

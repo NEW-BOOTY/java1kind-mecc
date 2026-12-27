@@ -1,0 +1,64 @@
+{
+  "approval_id": "5e4da99ccb434a05",
+  "consumed_count": 0,
+  "env_names": [
+    "HOME",
+    "LANG",
+    "PATH"
+  ],
+  "env_value_hashes": {
+    "HOME": "0c9a453fad615c83c57d57c2b2be05fa938f0791d7624db43827a033227bf78b",
+    "LANG": "99fed2d548c2eb1022f4067f97fe838a2c3ea60ee0e0f53086788505c3ababad",
+    "PATH": "9dd2d16d07a3faaa1c19dba33a9fd44986f9de534046f4e5954b20f65275fe92"
+  },
+  "expires_at": "2026-10-27T06:45:51Z",
+  "issued_at": "2026-10-27T06:15:51Z",
+  "issued_by": "phase3-test",
+  "operation": "test",
+  "plan_digest": "be63513f997d88e57cd9171b2827077dc61be4ab67fc368675e5439d71b6ff84",
+  "plan_snapshot": {
+    "adapter": "python.pytest",
+    "args": [
+      "-m",
+      "pytest",
+      "-p",
+      "no:cacheprovider",
+      "/project"
+    ],
+    "cwd": "/work",
+    "env": {
+      "HOME": "/work",
+      "LANG": "C.UTF-8",
+      "PATH": "/usr/local/bin:/usr/bin:/bin:/mecc/venv/bin"
+    },
+    "executable": "/mecc/venv/bin/python",
+    "execution_activation": "ACTIVE_SANDBOX",
+    "fs_policy": {
+      "project_mount": "read-only at /project",
+      "symlinks_escaping_project": [],
+      "writable": [
+        "/work"
+      ]
+    },
+    "network_policy": "none (dedicated network namespace, loopback down)",
+    "operation": "test",
+    "plan_digest": "be63513f997d88e57cd9171b2827077dc61be4ab67fc368675e5439d71b6ff84",
+    "project": "/tmp/pytest-of-root/pytest-26/test_approval_lifecycle_and_in0/fixproj",
+    "resource_limits": {
+      "concurrency": 1,
+      "est_memory_mb": 256,
+      "min_available_memory_mb": 256,
+      "min_disk_free_gb": 0.01,
+      "timeout_s": 600
+    },
+    "source_digest": "4b5827cb79248a7847f06be73627171b5e37aa3de33b3ea47505c28df012f4d6",
+    "toolchain_prerequisites": [
+      "MECC venv python",
+      "project importable from /project"
+    ]
+  },
+  "project": "/tmp/pytest-of-root/pytest-26/test_approval_lifecycle_and_in0/fixproj",
+  "single_use": true,
+  "source_digest": "4b5827cb79248a7847f06be73627171b5e37aa3de33b3ea47505c28df012f4d6",
+  "status": "ACTIVE"
+}

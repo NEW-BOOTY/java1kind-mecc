@@ -1,0 +1,96 @@
+{
+  "kind": "commercial_release_qualification",
+  "market_demand": {
+    "detail": "Demonstrated market demand (paying customers, adoption, revenue) cannot be assessed from repository evidence and is NOT claimed. Technical readiness and market demand are separate axes.",
+    "status": "NOT_TESTED"
+  },
+  "note": "Qualification is evidence-based and read-only. It is not a certification, audit, or guarantee of commercial success.",
+  "path": "/home/hatch/workspace/recallradar",
+  "project": "recallradar",
+  "status": "VERIFIED",
+  "technical_readiness": {
+    "criteria": [
+      {
+        "criterion": "product_packaging",
+        "detail": "manifest + build configuration",
+        "evidence": [
+          "pyproject.toml",
+          "web/package.json"
+        ],
+        "status": "VERIFIED"
+      },
+      {
+        "criterion": "deployment_reproducibility",
+        "detail": "requires BOTH a lockfile and a deployment configuration for VERIFIED",
+        "evidence": [],
+        "status": "NOT_FOUND"
+      },
+      {
+        "criterion": "licensing_documentation",
+        "detail": "",
+        "evidence": [
+          "LICENSE"
+        ],
+        "status": "VERIFIED"
+      },
+      {
+        "criterion": "test_evidence",
+        "detail": "No authorized execution evidence exists for this project; detected tests are not executed results. NOT_TESTED, never upgraded.",
+        "evidence": [
+          "test files/framework detected"
+        ],
+        "status": "NOT_TESTED"
+      },
+      {
+        "criterion": "security_evidence",
+        "detail": "No authorized security scan of this project has been run in MECC. MECC's own scanner results say nothing about this project.",
+        "evidence": [],
+        "status": "NOT_TESTED"
+      },
+      {
+        "criterion": "api_stability",
+        "detail": "an API contract file plus versioning evidence; stability itself is a maintainer commitment, not something a scan can prove",
+        "evidence": [
+          "git repository (tags not inspected)"
+        ],
+        "status": "INFERRED"
+      },
+      {
+        "criterion": "operational_supportability",
+        "detail": "",
+        "evidence": [],
+        "status": "NOT_FOUND"
+      },
+      {
+        "criterion": "version_management",
+        "detail": "",
+        "evidence": [
+          "git repository (tags not inspected)"
+        ],
+        "status": "VERIFIED"
+      },
+      {
+        "criterion": "release_artifacts",
+        "detail": "directory presence only; artifact integrity is assessed at build time",
+        "evidence": [],
+        "status": "NOT_FOUND"
+      },
+      {
+        "criterion": "customer_onboarding",
+        "detail": "documentation inference only",
+        "evidence": [],
+        "status": "NOT_FOUND"
+      }
+    ],
+    "summary": {
+      "INFERRED": 1,
+      "NOT_FOUND": 4,
+      "NOT_TESTED": 2,
+      "VERIFIED": 3
+    }
+  },
+  "types": [
+    "node",
+    "python"
+  ]
+}

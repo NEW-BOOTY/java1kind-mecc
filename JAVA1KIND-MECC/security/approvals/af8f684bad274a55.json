@@ -1,0 +1,64 @@
+{
+  "approval_id": "af8f684bad274a55",
+  "consumed_count": 1,
+  "env_names": [
+    "HOME",
+    "LANG",
+    "PATH"
+  ],
+  "env_value_hashes": {
+    "HOME": "0c9a453fad615c83c57d57c2b2be05fa938f0791d7624db43827a033227bf78b",
+    "LANG": "99fed2d548c2eb1022f4067f97fe838a2c3ea60ee0e0f53086788505c3ababad",
+    "PATH": "9dd2d16d07a3faaa1c19dba33a9fd44986f9de534046f4e5954b20f65275fe92"
+  },
+  "expires_at": "2026-10-27T06:43:57Z",
+  "issued_at": "2026-10-27T06:13:57Z",
+  "issued_by": "phase4-test",
+  "operation": "test",
+  "plan_digest": "9eb507886414a549f593ea6a3464b2bfb209748e83caf43618b8e25f5da0e1ef",
+  "plan_snapshot": {
+    "adapter": "python.pytest",
+    "args": [
+      "-m",
+      "pytest",
+      "-p",
+      "no:cacheprovider",
+      "/project"
+    ],
+    "cwd": "/work",
+    "env": {
+      "HOME": "/work",
+      "LANG": "C.UTF-8",
+      "PATH": "/usr/local/bin:/usr/bin:/bin:/mecc/venv/bin"
+    },
+    "executable": "/mecc/venv/bin/python",
+    "execution_activation": "ACTIVE_SANDBOX",
+    "fs_policy": {
+      "project_mount": "read-only at /project",
+      "symlinks_escaping_project": [],
+      "writable": [
+        "/work"
+      ]
+    },
+    "network_policy": "none (dedicated network namespace, loopback down)",
+    "operation": "test",
+    "plan_digest": "9eb507886414a549f593ea6a3464b2bfb209748e83caf43618b8e25f5da0e1ef",
+    "project": "/tmp/pytest-of-root/pytest-25/test_sandbox_memory_growth_rss0/memproj",
+    "resource_limits": {
+      "concurrency": 1,
+      "est_memory_mb": 256,
+      "min_available_memory_mb": 256,
+      "min_disk_free_gb": 0.01,
+      "timeout_s": 600
+    },
+    "source_digest": "cecac1806a4e7def10e668956c2431be91d4ef1eb66a5544d2097caa6e619d06",
+    "toolchain_prerequisites": [
+      "MECC venv python",
+      "project importable from /project"
+    ]
+  },
+  "project": "/tmp/pytest-of-root/pytest-25/test_sandbox_memory_growth_rss0/memproj",
+  "single_use": true,
+  "source_digest": "cecac1806a4e7def10e668956c2431be91d4ef1eb66a5544d2097caa6e619d06",
+  "status": "CONSUMED"
+}

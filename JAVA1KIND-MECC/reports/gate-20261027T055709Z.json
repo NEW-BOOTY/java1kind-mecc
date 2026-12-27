@@ -1,0 +1,24 @@
+{
+  "kind": "security_gate_evaluation",
+  "notes": [],
+  "outcomes": [
+    {
+      "check": "bandit_sast",
+      "required": true,
+      "verdict": "FAIL"
+    },
+    {
+      "check": "pip_audit_dependencies",
+      "required": true,
+      "verdict": "PASS"
+    },
+    {
+      "check": "secret_pattern_scan",
+      "required": true,
+      "verdict": "PASS"
+    }
+  ],
+  "overall": "FAIL",
+  "policy_version": "1.0",
+  "rule": "A required check that is NOT_AVAILABLE or NOT_TESTED can never produce a PASS gate verdict."
+}

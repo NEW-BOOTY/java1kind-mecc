@@ -1,0 +1,12 @@
+{
+  "duration_s": 3.72,
+  "engine_status": "COMPLETED",
+  "exit_code": 0,
+  "scope": "MECC self-test suite only",
+  "status": "VERIFIED",
+  "stderr_tail": [],
+  "stdout_tail": [
+    "...........                                                              [100%]",
+    "11 passed in 2.93s"
+  ]
+}

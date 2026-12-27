@@ -1,0 +1,32 @@
+{
+  "adapter": "python.pytest",
+  "authorization_issued_by": "phase3-test",
+  "authorization_ref": "ed61db0697a94f32",
+  "completed_at": "2026-10-27T05:55:56Z",
+  "duration_s": 0.07,
+  "exit_code": 127,
+  "exit_status": "FAILED",
+  "integrity_note": "All digests in this bundle are locally generated SHA-256 hashes. This is NOT a signed attestation: no signing key or authorized signing mechanism is configured in MECC.",
+  "kind": "mecc_execution_evidence",
+  "operation": "test",
+  "operation_id": "51bb44f52fcd",
+  "output_artifacts": [],
+  "plan_digest": "61ed012d8872cedd30ac8b66c5c858dae35691767011045b0d5b27ecc0777c33",
+  "project": "/tmp/pytest-of-root/pytest-8/test_execute_fixture_end_to_en0/fixproj4",
+  "resource_utilization": {
+    "disk_free_gb_after": 138.16,
+    "disk_free_gb_before": 138.16,
+    "memory_available_before_mb": 646,
+    "peak_rss_mb": 1.9
+  },
+  "source_digest": "4b5827cb79248a7847f06be73627171b5e37aa3de33b3ea47505c28df012f4d6",
+  "started_at": "2026-10-27T05:55:56Z",
+  "stderr_tail": [
+    "/usr/bin/env: \u2018/bin/bash\u2019: No such file or directory"
+  ],
+  "stdout_tail": [],
+  "toolchain_versions": {
+    "node": "v24.22.1",
+    "python": "3.12.3"
+  }
+}

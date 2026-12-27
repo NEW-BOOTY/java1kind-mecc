@@ -1,0 +1,669 @@
+{
+  "note": "Read-only scan. Discovered projects were not modified, built, or executed.",
+  "project_count": 50,
+  "projects": [
+    {
+      "file_count": 122,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-27T05:48:00Z",
+      "name": "agents",
+      "path": "/home/hatch/workspace/agents",
+      "size_bytes": 6595845,
+      "types": []
+    },
+    {
+      "file_count": 113,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-24T10:36:07Z",
+      "name": "apif-acquisition-campaign",
+      "path": "/home/hatch/workspace/apif-acquisition-campaign",
+      "size_bytes": 828651,
+      "types": []
+    },
+    {
+      "file_count": 13,
+      "file_count_truncated": false,
+      "has_tests": true,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-24T21:00:50Z",
+      "name": "apif-first-revenue",
+      "path": "/home/hatch/workspace/apif-first-revenue",
+      "size_bytes": 149289,
+      "types": []
+    },
+    {
+      "file_count": 191,
+      "file_count_truncated": false,
+      "has_tests": true,
+      "is_git_repo": false,
+      "manifests": [
+        "AURICORE/pyproject.toml",
+        "work/mvp_generated/pyproject.toml"
+      ],
+      "modified": "2026-10-26T03:28:59Z",
+      "name": "auricore-enterprise",
+      "path": "/home/hatch/workspace/auricore-enterprise",
+      "size_bytes": 923051,
+      "types": [
+        "python"
+      ]
+    },
+    {
+      "file_count": 2,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-24T23:46:56Z",
+      "name": "autonomous-revenue-system",
+      "path": "/home/hatch/workspace/autonomous-revenue-system",
+      "size_bytes": 5905,
+      "types": []
+    },
+    {
+      "file_count": 1,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-21T12:01:46Z",
+      "name": "bin",
+      "path": "/home/hatch/workspace/bin",
+      "size_bytes": 40227721,
+      "types": []
+    },
+    {
+      "file_count": 348,
+      "file_count_truncated": false,
+      "has_tests": true,
+      "is_git_repo": false,
+      "manifests": [
+        ".next/package.json",
+        ".next/types/package.json",
+        "package.json"
+      ],
+      "modified": "2026-10-27T05:26:54Z",
+      "name": "coi-chase",
+      "path": "/home/hatch/workspace/coi-chase",
+      "size_bytes": 46584482,
+      "types": [
+        "node"
+      ]
+    },
+    {
+      "file_count": 13,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-21T06:19:17Z",
+      "name": "commercialization-os",
+      "path": "/home/hatch/workspace/commercialization-os",
+      "size_bytes": 1517323,
+      "types": []
+    },
+    {
+      "file_count": 6,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-09-24T02:53:10Z",
+      "name": "cron.d",
+      "path": "/home/hatch/workspace/cron.d",
+      "size_bytes": 9401,
+      "types": []
+    },
+    {
+      "file_count": 12,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-21T05:06:23Z",
+      "name": "custom-connectors",
+      "path": "/home/hatch/workspace/custom-connectors",
+      "size_bytes": 27527,
+      "types": []
+    },
+    {
+      "file_count": 12,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-25T21:41:55Z",
+      "name": "custom-skills",
+      "path": "/home/hatch/workspace/custom-skills",
+      "size_bytes": 16666,
+      "types": []
+    },
+    {
+      "file_count": 101,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-09-28T19:06:05Z",
+      "name": "feed",
+      "path": "/home/hatch/workspace/feed",
+      "size_bytes": 13270339,
+      "types": []
+    },
+    {
+      "file_count": 62,
+      "file_count_truncated": false,
+      "has_tests": true,
+      "is_git_repo": false,
+      "manifests": [
+        "requirements.txt"
+      ],
+      "modified": "2026-10-22T07:11:57Z",
+      "name": "find-my-money",
+      "path": "/home/hatch/workspace/find-my-money",
+      "size_bytes": 598704,
+      "types": [
+        "python"
+      ]
+    },
+    {
+      "file_count": 8,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-21T16:37:47Z",
+      "name": "first-revenue-diagnostic",
+      "path": "/home/hatch/workspace/first-revenue-diagnostic",
+      "size_bytes": 61134,
+      "types": []
+    },
+    {
+      "file_count": 232,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-27T03:24:05Z",
+      "name": "goals",
+      "path": "/home/hatch/workspace/goals",
+      "size_bytes": 1508065918,
+      "types": []
+    },
+    {
+      "file_count": 1,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-25T00:31:45Z",
+      "name": "groomloop-site",
+      "path": "/home/hatch/workspace/groomloop-site",
+      "size_bytes": 7803,
+      "types": []
+    },
+    {
+      "file_count": 88,
+      "file_count_truncated": false,
+      "has_tests": true,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-24T01:49:37Z",
+      "name": "java1kind-acquisition",
+      "path": "/home/hatch/workspace/java1kind-acquisition",
+      "size_bytes": 776595,
+      "types": []
+    },
+    {
+      "file_count": 132,
+      "file_count_truncated": false,
+      "has_tests": true,
+      "is_git_repo": false,
+      "manifests": [
+        "JAVA1KIND-AI-BRIDGE/pyproject.toml",
+        "JAVA1KIND-AI-BRIDGE/requirements.txt"
+      ],
+      "modified": "2026-10-21T07:08:34Z",
+      "name": "java1kind-ai-bridge-build",
+      "path": "/home/hatch/workspace/java1kind-ai-bridge-build",
+      "size_bytes": 1338175,
+      "types": [
+        "python"
+      ]
+    },
+    {
+      "file_count": 1797,
+      "file_count_truncated": false,
+      "has_tests": true,
+      "is_git_repo": false,
+      "manifests": [
+        "JAVA1KIND-AUTOFINISH/dashboard/package.json",
+        "JAVA1KIND-AUTOFINISH/pyproject.toml",
+        "JAVA1KIND-AUTOFINISH/requirements.txt",
+        "staging/JAVA1KIND-AUTOFINISH/pyproject.toml",
+        "staging/JAVA1KIND-AUTOFINISH/requirements.txt",
+        "v2/JAVA1KIND-AUTOFINISH/pyproject.toml",
+        "v2/JAVA1KIND-AUTOFINISH/requirements.txt"
+      ],
+      "modified": "2026-10-24T20:39:57Z",
+      "name": "java1kind-autofinish-build",
+      "path": "/home/hatch/workspace/java1kind-autofinish-build",
+      "size_bytes": 15750865,
+      "types": [
+        "node",
+        "python"
+      ]
+    },
+    {
+      "file_count": 11,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-27T05:50:33Z",
+      "name": "java1kind-global-advertising-v1",
+      "path": "/home/hatch/workspace/java1kind-global-advertising-v1",
+      "size_bytes": 55942,
+      "types": []
+    },
+    {
+      "file_count": 10,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-27T05:36:12Z",
+      "name": "java1kind-linkedin-business-v1",
+      "path": "/home/hatch/workspace/java1kind-linkedin-business-v1",
+      "size_bytes": 67209,
+      "types": []
+    },
+    {
+      "file_count": 18,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-23T18:31:25Z",
+      "name": "java1kind-linkedin-marketing",
+      "path": "/home/hatch/workspace/java1kind-linkedin-marketing",
+      "size_bytes": 182096,
+      "types": []
+    },
+    {
+      "file_count": 293,
+      "file_count_truncated": false,
+      "has_tests": true,
+      "is_git_repo": false,
+      "manifests": [
+        "apps/marketplace/package.json",
+        "apps/universe/package.json",
+        "package.json",
+        "services/api/package.json"
+      ],
+      "modified": "2026-10-15T21:36:24Z",
+      "name": "java1kind-prompt-commerce",
+      "path": "/home/hatch/workspace/java1kind-prompt-commerce",
+      "size_bytes": 215618685,
+      "types": [
+        "node"
+      ]
+    },
+    {
+      "file_count": 264,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-27T03:33:48Z",
+      "name": "java1kind-site-v2",
+      "path": "/home/hatch/workspace/java1kind-site-v2",
+      "size_bytes": 41972247,
+      "types": []
+    },
+    {
+      "file_count": 9,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-09-28T17:23:23Z",
+      "name": "job-hunt",
+      "path": "/home/hatch/workspace/job-hunt",
+      "size_bytes": 201197,
+      "types": []
+    },
+    {
+      "file_count": 888,
+      "file_count_truncated": false,
+      "has_tests": true,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-24T16:19:30Z",
+      "name": "mehlani-ultramind",
+      "path": "/home/hatch/workspace/mehlani-ultramind",
+      "size_bytes": 4439268148,
+      "types": []
+    },
+    {
+      "file_count": 49,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-27T02:26:08Z",
+      "name": "memory",
+      "path": "/home/hatch/workspace/memory",
+      "size_bytes": 15914,
+      "types": []
+    },
+    {
+      "file_count": 17,
+      "file_count_truncated": false,
+      "has_tests": true,
+      "is_git_repo": false,
+      "manifests": [
+        "pyproject.toml",
+        "requirements.txt"
+      ],
+      "modified": "2026-10-23T18:02:47Z",
+      "name": "nexus-7",
+      "path": "/home/hatch/workspace/nexus-7",
+      "size_bytes": 200151,
+      "types": [
+        "python"
+      ]
+    },
+    {
+      "file_count": 2,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-09-27T21:21:42Z",
+      "name": "objectives",
+      "path": "/home/hatch/workspace/objectives",
+      "size_bytes": 5761,
+      "types": []
+    },
+    {
+      "file_count": 4,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-09-24T04:13:15Z",
+      "name": "onboarding_tour",
+      "path": "/home/hatch/workspace/onboarding_tour",
+      "size_bytes": 2946236,
+      "types": []
+    },
+    {
+      "file_count": 84,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-05T21:15:46Z",
+      "name": "proactivity",
+      "path": "/home/hatch/workspace/proactivity",
+      "size_bytes": 2475750,
+      "types": []
+    },
+    {
+      "file_count": 1,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-02T05:16:39Z",
+      "name": "profile-images",
+      "path": "/home/hatch/workspace/profile-images",
+      "size_bytes": 5708,
+      "types": []
+    },
+    {
+      "file_count": 0,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-25T00:04:40Z",
+      "name": "project-genesis",
+      "path": "/home/hatch/workspace/project-genesis",
+      "size_bytes": 0,
+      "types": []
+    },
+    {
+      "file_count": 46,
+      "file_count_truncated": false,
+      "has_tests": true,
+      "is_git_repo": true,
+      "manifests": [
+        "pyproject.toml",
+        "web/package.json"
+      ],
+      "modified": "2026-10-26T23:39:05Z",
+      "name": "recallradar",
+      "path": "/home/hatch/workspace/recallradar",
+      "size_bytes": 942006,
+      "types": [
+        "node",
+        "python"
+      ]
+    },
+    {
+      "file_count": 8,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-15T17:32:18Z",
+      "name": "research_notes",
+      "path": "/home/hatch/workspace/research_notes",
+      "size_bytes": 115642,
+      "types": []
+    },
+    {
+      "file_count": 376,
+      "file_count_truncated": false,
+      "has_tests": true,
+      "is_git_repo": false,
+      "manifests": [
+        "requirements.txt"
+      ],
+      "modified": "2026-10-25T04:04:26Z",
+      "name": "revenue-sentinel",
+      "path": "/home/hatch/workspace/revenue-sentinel",
+      "size_bytes": 1717986,
+      "types": [
+        "python"
+      ]
+    },
+    {
+      "file_count": 7,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-20T17:02:12Z",
+      "name": "revenue-sentinel-deploy-assets",
+      "path": "/home/hatch/workspace/revenue-sentinel-deploy-assets",
+      "size_bytes": 13135,
+      "types": []
+    },
+    {
+      "file_count": 258,
+      "file_count_truncated": false,
+      "has_tests": true,
+      "is_git_repo": false,
+      "manifests": [
+        "revenue-sentinel/requirements.txt"
+      ],
+      "modified": "2026-10-20T17:02:39Z",
+      "name": "revenue-sentinel-pkg",
+      "path": "/home/hatch/workspace/revenue-sentinel-pkg",
+      "size_bytes": 1153533,
+      "types": [
+        "python"
+      ]
+    },
+    {
+      "file_count": 0,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-09-24T02:53:10Z",
+      "name": "scheduler",
+      "path": "/home/hatch/workspace/scheduler",
+      "size_bytes": 0,
+      "types": []
+    },
+    {
+      "file_count": 5,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-25T01:33:51Z",
+      "name": "secondsniff-site",
+      "path": "/home/hatch/workspace/secondsniff-site",
+      "size_bytes": 17849,
+      "types": []
+    },
+    {
+      "file_count": 628,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-09-24T04:36:51Z",
+      "name": "self_improvement",
+      "path": "/home/hatch/workspace/self_improvement",
+      "size_bytes": 13153206,
+      "types": []
+    },
+    {
+      "file_count": 5,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-15T18:01:23Z",
+      "name": "space_data",
+      "path": "/home/hatch/workspace/space_data",
+      "size_bytes": 424121,
+      "types": []
+    },
+    {
+      "file_count": 0,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-09-24T02:53:11Z",
+      "name": "spaces",
+      "path": "/home/hatch/workspace/spaces",
+      "size_bytes": 0,
+      "types": []
+    },
+    {
+      "file_count": 1,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-27T04:37:43Z",
+      "name": "system",
+      "path": "/home/hatch/workspace/system",
+      "size_bytes": 72867,
+      "types": []
+    },
+    {
+      "file_count": 975,
+      "file_count_truncated": false,
+      "has_tests": true,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-20T00:24:39Z",
+      "name": "the-homie-character",
+      "path": "/home/hatch/workspace/the-homie-character",
+      "size_bytes": 361666646,
+      "types": []
+    },
+    {
+      "file_count": 39,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-15T17:54:14Z",
+      "name": "ts-spaces",
+      "path": "/home/hatch/workspace/ts-spaces",
+      "size_bytes": 9734910,
+      "types": []
+    },
+    {
+      "file_count": 70,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-21T06:03:35Z",
+      "name": "user",
+      "path": "/home/hatch/workspace/user",
+      "size_bytes": 63637368,
+      "types": []
+    },
+    {
+      "file_count": 295,
+      "file_count_truncated": false,
+      "has_tests": true,
+      "is_git_repo": true,
+      "manifests": [
+        "package.json"
+      ],
+      "modified": "2026-10-27T05:19:33Z",
+      "name": "waiverdesk",
+      "path": "/home/hatch/workspace/waiverdesk",
+      "size_bytes": 9349846,
+      "types": [
+        "node"
+      ]
+    },
+    {
+      "file_count": 2,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-24T09:48:05Z",
+      "name": "week-ahead-prep",
+      "path": "/home/hatch/workspace/week-ahead-prep",
+      "size_bytes": 6259,
+      "types": []
+    },
+    {
+      "file_count": 71,
+      "file_count_truncated": false,
+      "has_tests": false,
+      "is_git_repo": false,
+      "manifests": [],
+      "modified": "2026-10-27T05:26:54Z",
+      "name": "your_files",
+      "path": "/home/hatch/workspace/your_files",
+      "size_bytes": 33297376,
+      "types": []
+    }
+  ],
+  "status": "VERIFIED",
+  "workspace_root": "/home/hatch/workspace"
+}

@@ -1,0 +1,30 @@
+{
+  "adapter": "python.pytest",
+  "authorization_issued_by": "phase3-test",
+  "authorization_ref": "464dc1b6ad6040e9",
+  "completed_at": "2026-10-27T06:11:07Z",
+  "duration_s": 15.02,
+  "exit_code": null,
+  "exit_status": "TIMEOUT",
+  "integrity_note": "All digests in this bundle are locally generated SHA-256 hashes. This is NOT a signed attestation: no signing key or authorized signing mechanism is configured in MECC.",
+  "kind": "mecc_execution_evidence",
+  "operation": "test",
+  "operation_id": "68b9134bb86c",
+  "output_artifacts": [],
+  "plan_digest": "2e82ccefaf4dc97fa653fe0d88d26eee0993743dcf02296e74af6067d7b44a98",
+  "project": "/tmp/pytest-of-root/pytest-21/test_execute_timeout_kills_pro0/slowproj",
+  "resource_utilization": {
+    "disk_free_gb_after": 138.15,
+    "disk_free_gb_before": 138.15,
+    "memory_available_before_mb": 1032,
+    "peak_rss_mb": 29.2
+  },
+  "source_digest": "93497db2d88b9746bdcebb3b5876d6051a70373ca4d4c21a3eea0559288ac43e",
+  "started_at": "2026-10-27T06:10:52Z",
+  "stderr_tail": [],
+  "stdout_tail": [],
+  "toolchain_versions": {
+    "node": "v24.22.1",
+    "python": "3.12.3"
+  }
+}

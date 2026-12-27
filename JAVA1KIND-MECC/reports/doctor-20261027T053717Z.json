@@ -1,0 +1,71 @@
+{
+  "concurrency_limit": 1,
+  "os": {
+    "machine": "x86_64",
+    "platform": "Linux-7.0.0-39-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "release": "7.0.0-39-generic",
+    "system": "Linux"
+  },
+  "resources": {
+    "cpu": {
+      "cpus": 2,
+      "loadavg": [
+        0.37,
+        0.79,
+        1.17
+      ]
+    },
+    "disk": {
+      "free_gb": 138.2,
+      "path": "/home/hatch/workspace",
+      "total_gb": 149.98,
+      "used_gb": 11.11
+    },
+    "memory": {
+      "available_mb": 390,
+      "swap_total_mb": 0,
+      "total_mb": 7935
+    }
+  },
+  "status": "VERIFIED",
+  "tools": {
+    "mecc_venv": {
+      "bandit": "/home/hatch/workspace/JAVA1KIND-MECC/venv/bin/bandit",
+      "coverage": "/home/hatch/workspace/JAVA1KIND-MECC/venv/bin/coverage",
+      "pip-audit": "/home/hatch/workspace/JAVA1KIND-MECC/venv/bin/pip-audit",
+      "pytest": "/home/hatch/workspace/JAVA1KIND-MECC/venv/bin/pytest"
+    },
+    "missing": [
+      "java",
+      "javac",
+      "mvn",
+      "gradle",
+      "go",
+      "rustc",
+      "cargo",
+      "docker",
+      "podman",
+      "shellcheck"
+    ],
+    "system": {
+      "bash": "/usr/bin/bash",
+      "cmake": "/usr/bin/cmake",
+      "curl": "/usr/bin/curl",
+      "fdfind": "/usr/bin/fdfind",
+      "gcc": "/usr/bin/gcc",
+      "gh": "/usr/bin/gh",
+      "git": "/usr/bin/git",
+      "jq": "/usr/bin/jq",
+      "make": "/usr/bin/make",
+      "node": "/usr/bin/node",
+      "npm": "/opt/hatch-image/bin/npm",
+      "npx": "/opt/hatch-image/bin/npx",
+      "python3": "/usr/bin/python3",
+      "rg": "/usr/bin/rg",
+      "sqlite3": "/usr/bin/sqlite3",
+      "wget": "/usr/bin/wget"
+    }
+  },
+  "user_note": "VM executes as root (uid=0); path restrictions are procedural, not isolation."
+}

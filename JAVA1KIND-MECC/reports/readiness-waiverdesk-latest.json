@@ -1,0 +1,101 @@
+{
+  "criteria": [
+    {
+      "criterion": "build_configuration",
+      "detail": "build system + lockfile presence",
+      "evidence": [
+        "npm",
+        "package-lock.json"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "criterion": "automated_tests",
+      "detail": "test framework or test files; test EXECUTION is not assessed here",
+      "evidence": [
+        "test files/dirs detected"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "criterion": "dependency_management",
+      "detail": "manifests present; a lockfile strengthens reproducibility",
+      "evidence": [
+        "package.json",
+        "package-lock.json"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "criterion": "security_controls",
+      "detail": "in-repo security configuration only; no scan of this project was run",
+      "evidence": [],
+      "status": "NOT_FOUND"
+    },
+    {
+      "criterion": "license_documentation",
+      "detail": "file presence only; license content is not legally verified",
+      "evidence": [
+        "LICENSE"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "criterion": "deployment_configuration",
+      "detail": "",
+      "evidence": [
+        "cloudflare"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "criterion": "logging_and_observability",
+      "detail": "keyword evidence only; code-level logging is not assessed read-only in Phase 2",
+      "evidence": [],
+      "status": "NOT_TESTED"
+    },
+    {
+      "criterion": "recovery_documentation",
+      "detail": "",
+      "evidence": [],
+      "status": "NOT_FOUND"
+    },
+    {
+      "criterion": "api_documentation",
+      "detail": "",
+      "evidence": [],
+      "status": "NOT_FOUND"
+    },
+    {
+      "criterion": "versioning",
+      "detail": "",
+      "evidence": [
+        "package.json version field",
+        "git repository (tags not inspected)"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "criterion": "ci_cd_readiness",
+      "detail": "",
+      "evidence": [
+        "github-actions"
+      ],
+      "status": "VERIFIED"
+    }
+  ],
+  "kind": "enterprise_readiness",
+  "note": "Evidence-based and read-only. VERIFIED means the artifact exists, not that it is correct, complete, or audited.",
+  "path": "/home/hatch/workspace/waiverdesk",
+  "project": "waiverdesk",
+  "status": "VERIFIED",
+  "summary": {
+    "INFERRED": 0,
+    "NOT_FOUND": 3,
+    "NOT_TESTED": 1,
+    "VERIFIED": 7
+  },
+  "types": [
+    "node"
+  ]
+}

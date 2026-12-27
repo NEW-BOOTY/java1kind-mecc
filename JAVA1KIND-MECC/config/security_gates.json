@@ -1,0 +1,1 @@
+{"fail_on_bandit_severities":["HIGH","MEDIUM"],"fail_on_secret_findings":true,"fail_on_vulnerable_dependencies":true,"required_checks":["bandit_sast","pip_audit_dependencies","secret_pattern_scan"],"tier_b_required":false,"version":"1.0","warn_on_bandit_severities":["LOW"]}

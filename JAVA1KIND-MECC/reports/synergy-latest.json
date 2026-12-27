@@ -1,0 +1,879 @@
+{
+  "edge_counts": {
+    "cross_reference": 9,
+    "shared_build_system": 4,
+    "shared_dependency": 3,
+    "shared_type": 37
+  },
+  "edges": [
+    {
+      "evidence": [
+        "typescript"
+      ],
+      "from": "coi-chase",
+      "to": "waiverdesk",
+      "type": "shared_dependency",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "pydantic"
+      ],
+      "from": "find-my-money",
+      "to": "nexus-7",
+      "type": "shared_dependency",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "fastapi",
+        "httpx",
+        "jinja2",
+        "pytest",
+        "python-multipart",
+        "uvicorn"
+      ],
+      "from": "find-my-money",
+      "to": "revenue-sentinel",
+      "type": "shared_dependency",
+      "weight": 6
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "auricore-enterprise",
+      "to": "find-my-money",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "auricore-enterprise",
+      "to": "java1kind-ai-bridge-build",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "auricore-enterprise",
+      "to": "java1kind-autofinish-build",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "auricore-enterprise",
+      "to": "nexus-7",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "auricore-enterprise",
+      "to": "recallradar",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "auricore-enterprise",
+      "to": "revenue-sentinel",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "auricore-enterprise",
+      "to": "revenue-sentinel-pkg",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "node"
+      ],
+      "from": "coi-chase",
+      "to": "java1kind-autofinish-build",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "node"
+      ],
+      "from": "coi-chase",
+      "to": "java1kind-prompt-commerce",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "node"
+      ],
+      "from": "coi-chase",
+      "to": "recallradar",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "node"
+      ],
+      "from": "coi-chase",
+      "to": "waiverdesk",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "find-my-money",
+      "to": "java1kind-ai-bridge-build",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "find-my-money",
+      "to": "java1kind-autofinish-build",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "find-my-money",
+      "to": "nexus-7",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "find-my-money",
+      "to": "recallradar",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "find-my-money",
+      "to": "revenue-sentinel",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "find-my-money",
+      "to": "revenue-sentinel-pkg",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "java1kind-ai-bridge-build",
+      "to": "java1kind-autofinish-build",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "java1kind-ai-bridge-build",
+      "to": "nexus-7",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "java1kind-ai-bridge-build",
+      "to": "recallradar",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "java1kind-ai-bridge-build",
+      "to": "revenue-sentinel",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "java1kind-ai-bridge-build",
+      "to": "revenue-sentinel-pkg",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "node"
+      ],
+      "from": "java1kind-autofinish-build",
+      "to": "java1kind-prompt-commerce",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "java1kind-autofinish-build",
+      "to": "nexus-7",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "node",
+        "python"
+      ],
+      "from": "java1kind-autofinish-build",
+      "to": "recallradar",
+      "type": "shared_type",
+      "weight": 2
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "java1kind-autofinish-build",
+      "to": "revenue-sentinel",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "java1kind-autofinish-build",
+      "to": "revenue-sentinel-pkg",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "node"
+      ],
+      "from": "java1kind-autofinish-build",
+      "to": "waiverdesk",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "node"
+      ],
+      "from": "java1kind-prompt-commerce",
+      "to": "recallradar",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "node"
+      ],
+      "from": "java1kind-prompt-commerce",
+      "to": "waiverdesk",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "nexus-7",
+      "to": "recallradar",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "nexus-7",
+      "to": "revenue-sentinel",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "nexus-7",
+      "to": "revenue-sentinel-pkg",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "recallradar",
+      "to": "revenue-sentinel",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "recallradar",
+      "to": "revenue-sentinel-pkg",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "node"
+      ],
+      "from": "recallradar",
+      "to": "waiverdesk",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python"
+      ],
+      "from": "revenue-sentinel",
+      "to": "revenue-sentinel-pkg",
+      "type": "shared_type",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "coi-chase documentation mentions 'memory'"
+      ],
+      "from": "coi-chase",
+      "to": "memory",
+      "type": "cross_reference",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "coi-chase documentation mentions 'scheduler'"
+      ],
+      "from": "coi-chase",
+      "to": "scheduler",
+      "type": "cross_reference",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "coi-chase documentation mentions 'user'"
+      ],
+      "from": "coi-chase",
+      "to": "user",
+      "type": "cross_reference",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "find-my-money documentation mentions 'system'"
+      ],
+      "from": "find-my-money",
+      "to": "system",
+      "type": "cross_reference",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "java1kind-acquisition documentation mentions 'java1kind-linkedin-marketing'"
+      ],
+      "from": "java1kind-acquisition",
+      "to": "java1kind-linkedin-marketing",
+      "type": "cross_reference",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "java1kind-acquisition documentation mentions 'revenue-sentinel'"
+      ],
+      "from": "java1kind-acquisition",
+      "to": "revenue-sentinel",
+      "type": "cross_reference",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "nexus-7 documentation mentions 'memory'"
+      ],
+      "from": "nexus-7",
+      "to": "memory",
+      "type": "cross_reference",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "revenue-sentinel documentation mentions 'scheduler'"
+      ],
+      "from": "revenue-sentinel",
+      "to": "scheduler",
+      "type": "cross_reference",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "revenue-sentinel documentation mentions 'user'"
+      ],
+      "from": "revenue-sentinel",
+      "to": "user",
+      "type": "cross_reference",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "npm"
+      ],
+      "from": "coi-chase",
+      "to": "java1kind-prompt-commerce",
+      "type": "shared_build_system",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "npm"
+      ],
+      "from": "coi-chase",
+      "to": "waiverdesk",
+      "type": "shared_build_system",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "npm"
+      ],
+      "from": "java1kind-prompt-commerce",
+      "to": "waiverdesk",
+      "type": "shared_build_system",
+      "weight": 1
+    },
+    {
+      "evidence": [
+        "python-packaging"
+      ],
+      "from": "nexus-7",
+      "to": "recallradar",
+      "type": "shared_build_system",
+      "weight": 1
+    }
+  ],
+  "node_count": 50,
+  "nodes": [
+    {
+      "has_tests": false,
+      "id": "agents",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/agents",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "apif-acquisition-campaign",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/apif-acquisition-campaign",
+      "types": []
+    },
+    {
+      "has_tests": true,
+      "id": "apif-first-revenue",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/apif-first-revenue",
+      "types": []
+    },
+    {
+      "has_tests": true,
+      "id": "auricore-enterprise",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/auricore-enterprise",
+      "types": [
+        "python"
+      ]
+    },
+    {
+      "has_tests": false,
+      "id": "autonomous-revenue-system",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/autonomous-revenue-system",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "bin",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/bin",
+      "types": []
+    },
+    {
+      "has_tests": true,
+      "id": "coi-chase",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/coi-chase",
+      "types": [
+        "node"
+      ]
+    },
+    {
+      "has_tests": false,
+      "id": "commercialization-os",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/commercialization-os",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "cron.d",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/cron.d",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "custom-connectors",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/custom-connectors",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "custom-skills",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/custom-skills",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "feed",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/feed",
+      "types": []
+    },
+    {
+      "has_tests": true,
+      "id": "find-my-money",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/find-my-money",
+      "types": [
+        "python"
+      ]
+    },
+    {
+      "has_tests": false,
+      "id": "first-revenue-diagnostic",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/first-revenue-diagnostic",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "goals",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/goals",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "groomloop-site",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/groomloop-site",
+      "types": []
+    },
+    {
+      "has_tests": true,
+      "id": "java1kind-acquisition",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/java1kind-acquisition",
+      "types": []
+    },
+    {
+      "has_tests": true,
+      "id": "java1kind-ai-bridge-build",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/java1kind-ai-bridge-build",
+      "types": [
+        "python"
+      ]
+    },
+    {
+      "has_tests": true,
+      "id": "java1kind-autofinish-build",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/java1kind-autofinish-build",
+      "types": [
+        "node",
+        "python"
+      ]
+    },
+    {
+      "has_tests": false,
+      "id": "java1kind-global-advertising-v1",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/java1kind-global-advertising-v1",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "java1kind-linkedin-business-v1",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/java1kind-linkedin-business-v1",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "java1kind-linkedin-marketing",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/java1kind-linkedin-marketing",
+      "types": []
+    },
+    {
+      "has_tests": true,
+      "id": "java1kind-prompt-commerce",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/java1kind-prompt-commerce",
+      "types": [
+        "node"
+      ]
+    },
+    {
+      "has_tests": false,
+      "id": "java1kind-site-v2",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/java1kind-site-v2",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "job-hunt",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/job-hunt",
+      "types": []
+    },
+    {
+      "has_tests": true,
+      "id": "mehlani-ultramind",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/mehlani-ultramind",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "memory",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/memory",
+      "types": []
+    },
+    {
+      "has_tests": true,
+      "id": "nexus-7",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/nexus-7",
+      "types": [
+        "python"
+      ]
+    },
+    {
+      "has_tests": false,
+      "id": "objectives",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/objectives",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "onboarding_tour",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/onboarding_tour",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "proactivity",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/proactivity",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "profile-images",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/profile-images",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "project-genesis",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/project-genesis",
+      "types": []
+    },
+    {
+      "has_tests": true,
+      "id": "recallradar",
+      "is_git_repo": true,
+      "path": "/home/hatch/workspace/recallradar",
+      "types": [
+        "node",
+        "python"
+      ]
+    },
+    {
+      "has_tests": false,
+      "id": "research_notes",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/research_notes",
+      "types": []
+    },
+    {
+      "has_tests": true,
+      "id": "revenue-sentinel",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/revenue-sentinel",
+      "types": [
+        "python"
+      ]
+    },
+    {
+      "has_tests": false,
+      "id": "revenue-sentinel-deploy-assets",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/revenue-sentinel-deploy-assets",
+      "types": []
+    },
+    {
+      "has_tests": true,
+      "id": "revenue-sentinel-pkg",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/revenue-sentinel-pkg",
+      "types": [
+        "python"
+      ]
+    },
+    {
+      "has_tests": false,
+      "id": "scheduler",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/scheduler",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "secondsniff-site",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/secondsniff-site",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "self_improvement",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/self_improvement",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "space_data",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/space_data",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "spaces",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/spaces",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "system",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/system",
+      "types": []
+    },
+    {
+      "has_tests": true,
+      "id": "the-homie-character",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/the-homie-character",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "ts-spaces",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/ts-spaces",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "user",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/user",
+      "types": []
+    },
+    {
+      "has_tests": true,
+      "id": "waiverdesk",
+      "is_git_repo": true,
+      "path": "/home/hatch/workspace/waiverdesk",
+      "types": [
+        "node"
+      ]
+    },
+    {
+      "has_tests": false,
+      "id": "week-ahead-prep",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/week-ahead-prep",
+      "types": []
+    },
+    {
+      "has_tests": false,
+      "id": "your_files",
+      "is_git_repo": false,
+      "path": "/home/hatch/workspace/your_files",
+      "types": []
+    }
+  ],
+  "note": "Proposed graph from read-only evidence. No repositories were merged, modified, or executed.",
+  "objective": "One coordinated enterprise platform with independently maintainable components.",
+  "recommendations": [
+    "Strongest shared-dependency pair: find-my-money \u2194 revenue-sentinel (6 shared: fastapi, httpx, jinja2, pytest, python-multipart) \u2014 candidate for a shared dependency baseline, keeping each component independently buildable.",
+    "9 documentation cross-references exist \u2014 candidate explicit integration points; formalize as documented APIs rather than coupling code.",
+    "Keep every component independently valuable: synergy edges are proposals for coordination (shared baselines, documented interfaces), never a reason to merge repositories or couple deployments.",
+    "Shared dependencies are evidence of a common stack only \u2014 they do NOT prove architectural or API compatibility. Compatibility claims require the api_contract_proposed edges to be checked against the actual OpenAPI documents."
+  ],
+  "status": "VERIFIED"
+}

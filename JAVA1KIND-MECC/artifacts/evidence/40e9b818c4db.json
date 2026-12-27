@@ -1,0 +1,51 @@
+{
+  "adapter": "python.pytest",
+  "authorization_issued_by": "debug",
+  "authorization_ref": "cea052a274b04599",
+  "completed_at": "2026-10-27T06:13:01Z",
+  "duration_s": 0.48,
+  "exit_code": 1,
+  "exit_status": "FAILED",
+  "integrity_note": "All digests in this bundle are locally generated SHA-256 hashes. This is NOT a signed attestation: no signing key or authorized signing mechanism is configured in MECC.",
+  "kind": "mecc_execution_evidence",
+  "operation": "test",
+  "operation_id": "40e9b818c4db",
+  "output_artifacts": [],
+  "plan_digest": "b47f7fdf5ae51d32889cb5752bc23798b48452b53515f66dfef0bff25b734fbc",
+  "project": "/tmp/tmpkuzvvgvc/dbg9",
+  "resource_utilization": {
+    "disk_free_gb_after": 138.15,
+    "disk_free_gb_before": 138.15,
+    "memory_available_before_mb": 664,
+    "peak_rss_mb": 29.7
+  },
+  "source_digest": "609f1aee6fda0cca9d73efe717c9bbe80b287c822bbd52843ab8085f350464da",
+  "started_at": "2026-10-27T06:13:01Z",
+  "stderr_tail": [],
+  "stdout_tail": [
+    "",
+    "=================================== FAILURES ===================================",
+    "__________________________ test_no_inherited_host_fds __________________________",
+    "",
+    "    def test_no_inherited_host_fds():",
+    "        bad = []",
+    "        for fd in range(3, 12):",
+    "            try:",
+    "                os.fstat(fd)",
+    "                bad.append(fd)",
+    "            except OSError:",
+    "                pass",
+    ">       assert not bad, f\"unexpected inherited fds: {bad}\"",
+    "E       AssertionError: unexpected inherited fds: [3, 4, 5, 6, 7, 8, 9, 10]",
+    "E       assert not [3, 4, 5, 6, 7, 8, ...]",
+    "",
+    "/project/tests/test_hardening.py:15: AssertionError",
+    "=========================== short test summary info ============================",
+    "FAILED ../project/tests/test_hardening.py::test_no_inherited_host_fds - Asser...",
+    "========================= 1 failed, 4 passed in 0.07s =========================="
+  ],
+  "toolchain_versions": {
+    "node": "v24.22.1",
+    "python": "3.12.3"
+  }
+}

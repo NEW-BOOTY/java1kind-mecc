@@ -1,0 +1,33 @@
+{
+  "concurrency_limit": 1,
+  "generated": "2026-10-27T02:34:42Z",
+  "note": "Statuses are copied from the underlying reports; nothing is upgraded here.",
+  "resources": {
+    "cpu": {
+      "cpus": 2,
+      "loadavg": [
+        3.05,
+        2.31,
+        1.5
+      ]
+    },
+    "disk": {
+      "free_gb": 88.49,
+      "path": "/home/hatch/workspace",
+      "total_gb": 99.98,
+      "used_gb": 10.8
+    },
+    "memory": {
+      "available_mb": 535,
+      "swap_total_mb": 0,
+      "total_mb": 7935
+    }
+  },
+  "sections": {
+    "doctor": "VERIFIED",
+    "projects": "VERIFIED",
+    "security": "VERIFIED",
+    "test": "VERIFIED"
+  },
+  "status": "VERIFIED"
+}

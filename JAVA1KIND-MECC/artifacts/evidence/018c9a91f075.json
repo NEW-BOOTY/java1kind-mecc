@@ -1,0 +1,47 @@
+{
+  "adapter": "python.pytest",
+  "authorization_issued_by": "phase3-test",
+  "authorization_ref": "79320fb5a356476a",
+  "completed_at": "2026-10-27T05:58:08Z",
+  "duration_s": 0.51,
+  "exit_code": 0,
+  "exit_status": "COMPLETED",
+  "integrity_note": "All digests in this bundle are locally generated SHA-256 hashes. This is NOT a signed attestation: no signing key or authorized signing mechanism is configured in MECC.",
+  "kind": "mecc_execution_evidence",
+  "operation": "test",
+  "operation_id": "018c9a91f075",
+  "output_artifacts": [
+    {
+      "path": "result.txt",
+      "sha256": "dcd22167f3ab965bf7a07fd2dd6a6dda553357bc1810049d35cd223026cb20a5",
+      "size_bytes": 16
+    }
+  ],
+  "plan_digest": "429941f7488f5b902e9502df2dbadf172d770820e4daedf0ec1b8e3107542ef2",
+  "project": "/tmp/pytest-of-root/pytest-12/test_execute_fixture_end_to_en0/fixproj4",
+  "resource_utilization": {
+    "disk_free_gb_after": 138.15,
+    "disk_free_gb_before": 138.15,
+    "memory_available_before_mb": 893,
+    "peak_rss_mb": 28.8
+  },
+  "source_digest": "4b5827cb79248a7847f06be73627171b5e37aa3de33b3ea47505c28df012f4d6",
+  "started_at": "2026-10-27T05:58:07Z",
+  "stderr_tail": [],
+  "stdout_tail": [
+    "============================= test session starts ==============================",
+    "platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.7.0",
+    "rootdir: /project",
+    "configfile: pyproject.toml",
+    "plugins: platformdirs-4.13.5",
+    "collected 4 items",
+    "",
+    "../project/tests/test_isolation.py ....                                  [100%]",
+    "",
+    "============================== 4 passed in 0.02s ==============================="
+  ],
+  "toolchain_versions": {
+    "node": "v24.22.1",
+    "python": "3.12.3"
+  }
+}

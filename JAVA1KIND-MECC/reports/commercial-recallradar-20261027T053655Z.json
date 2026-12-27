@@ -1,0 +1,100 @@
+{
+  "criteria": [
+    {
+      "criterion": "product_identity",
+      "detail": "from README/package metadata as written by the project",
+      "evidence": [
+        "RecallRadar\u2122",
+        "Copyright \u00a9 2026 Devin B. Royal. All Rights Reserved.",
+        "Automated product-recall intelligence for small online sellers, independent"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "criterion": "customer_problem",
+      "detail": "inference from project documentation only; no market validation is claimed",
+      "evidence": [],
+      "status": "NOT_FOUND"
+    },
+    {
+      "criterion": "api_or_service_interfaces",
+      "detail": "",
+      "evidence": [
+        "README mentions interfaces"
+      ],
+      "status": "INFERRED"
+    },
+    {
+      "criterion": "deployment_readiness",
+      "detail": "reuses the enterprise deployment evidence",
+      "evidence": [],
+      "status": "NOT_FOUND"
+    },
+    {
+      "criterion": "licensing_readiness",
+      "detail": "a LICENSE file is necessary, not sufficient, for licensing",
+      "evidence": [
+        "LICENSE"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "criterion": "documentation",
+      "detail": "",
+      "evidence": [
+        "README.md",
+        "docs/"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "criterion": "supportability",
+      "detail": "support channels are assessed by artifact presence only",
+      "evidence": [],
+      "status": "NOT_FOUND"
+    },
+    {
+      "criterion": "enterprise_integration",
+      "detail": "keyword inference; no integration was exercised",
+      "evidence": [],
+      "status": "NOT_TESTED"
+    },
+    {
+      "criterion": "security_assurance",
+      "detail": "artifact presence only \u2014 NOT an audit, certification, or penetration test",
+      "evidence": [],
+      "status": "NOT_FOUND"
+    },
+    {
+      "criterion": "operational_maturity",
+      "detail": "composed from CI, recovery, and test evidence",
+      "evidence": [
+        "automated_tests"
+      ],
+      "status": "INFERRED"
+    }
+  ],
+  "kind": "commercialization_readiness",
+  "note": "Non-destructive assessment of available evidence. No customers, revenue, certifications, or completed audits are claimed or implied.",
+  "path": "/home/hatch/workspace/recallradar",
+  "project": "recallradar",
+  "recommendations": [
+    "Add evidence for 'customer_problem' (currently NOT_FOUND).",
+    "Replace inferred evidence for 'api_or_service_interfaces' with a verifiable artifact.",
+    "Add evidence for 'deployment_readiness' (currently NOT_FOUND).",
+    "Add evidence for 'supportability' (currently NOT_FOUND).",
+    "Add evidence for 'security_assurance' (currently NOT_FOUND).",
+    "Replace inferred evidence for 'operational_maturity' with a verifiable artifact."
+  ],
+  "status": "VERIFIED",
+  "summary": {
+    "INFERRED": 2,
+    "NOT_FOUND": 4,
+    "NOT_TESTED": 1,
+    "VERIFIED": 3
+  },
+  "types": [
+    "node",
+    "python"
+  ]
+}

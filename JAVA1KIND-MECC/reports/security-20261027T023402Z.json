@@ -1,0 +1,42 @@
+{
+  "honesty_note": "Absence of findings is limited to the scanners actually run. NOT_AVAILABLE scanners prove nothing.",
+  "python": "3.12.3",
+  "scanners": {
+    "bandit": {
+      "issues_by_severity": {
+        "SEVERITY.HIGH": 0,
+        "SEVERITY.LOW": 5,
+        "SEVERITY.MEDIUM": 0
+      },
+      "issues_total": 5,
+      "status": "VERIFIED"
+    },
+    "gitleaks": {
+      "note": "not installed (Phase 1 authorization covers pytest/coverage/bandit/pip-audit only)",
+      "status": "NOT_AVAILABLE"
+    },
+    "pip-audit": {
+      "dependencies_checked": 36,
+      "status": "VERIFIED",
+      "vulnerable_dependencies": []
+    },
+    "semgrep": {
+      "note": "not installed (Phase 1 authorization covers pytest/coverage/bandit/pip-audit only)",
+      "status": "NOT_AVAILABLE"
+    },
+    "syft": {
+      "note": "not installed (Phase 1 authorization covers pytest/coverage/bandit/pip-audit only)",
+      "status": "NOT_AVAILABLE"
+    },
+    "trivy": {
+      "note": "not installed (Phase 1 authorization covers pytest/coverage/bandit/pip-audit only)",
+      "status": "NOT_AVAILABLE"
+    }
+  },
+  "secret_scan": {
+    "files_scanned": 49,
+    "findings": [],
+    "status": "VERIFIED"
+  },
+  "status": "VERIFIED"
+}

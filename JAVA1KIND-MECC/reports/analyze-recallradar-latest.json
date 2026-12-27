@@ -1,0 +1,49 @@
+{
+  "file_count": 46,
+  "has_tests": true,
+  "intelligence": {
+    "build_systems": [
+      "python-packaging"
+    ],
+    "ci_cd": [],
+    "container_configs": [],
+    "declared_dependencies": {},
+    "dependency_managers": [
+      "pip"
+    ],
+    "deployment_manifests": [],
+    "documentation": [
+      "README.md",
+      "docs/"
+    ],
+    "license_files": [
+      "LICENSE"
+    ],
+    "lockfiles": [],
+    "security_configs": [],
+    "test_frameworks": []
+  },
+  "is_git_repo": true,
+  "languages_by_file_count": {
+    "javascript": 1,
+    "json": 6,
+    "markdown": 7,
+    "python": 10,
+    "shell": 1,
+    "toml": 1,
+    "typescript": 2
+  },
+  "manifests": [
+    "pyproject.toml",
+    "web/package.json"
+  ],
+  "name": "recallradar",
+  "note": "Read-only. No build script was executed and nothing was modified. Detection does not imply execution permission.",
+  "package_json": null,
+  "path": "/home/hatch/workspace/recallradar",
+  "status": "VERIFIED",
+  "types": [
+    "node",
+    "python"
+  ]
+}

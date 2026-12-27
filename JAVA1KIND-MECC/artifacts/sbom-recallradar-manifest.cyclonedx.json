@@ -1,0 +1,22 @@
+{
+  "bomFormat": "CycloneDX",
+  "completeness": "INCOMPLETE_RESOLUTION",
+  "components": [],
+  "generated": "2026-10-27T05:36:56Z",
+  "metadata": {
+    "component": {
+      "name": "recallradar",
+      "type": "application"
+    }
+  },
+  "sources": [
+    "pyproject.toml"
+  ],
+  "specVersion": "1.5",
+  "warnings": [
+    "Manifest-derived inventory: declared specifiers are not resolved versions.",
+    "Transitive dependencies are NOT included and were NOT invented.",
+    "0 of 0 components are unresolved declarations.",
+    "A fully resolved SBOM requires an authorized environment build/lockfile audit."
+  ]
+}
